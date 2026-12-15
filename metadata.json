@@ -1,0 +1,6 @@
+{
+  "name": "WarpFlow",
+  "description": "Fast and reliable Cloudflare WireGuard VPN client with smart endpoint scanning and live traffic telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
